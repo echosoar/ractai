@@ -1,6 +1,6 @@
 {
-  "version": "0.2.75",
-  "releaseDate": "2026-10-31T09:21:29Z",
+  "version": "0.2.76",
+  "releaseDate": "2026-12-02T11:19:28Z",
   "downloads": {
     "universal": {
       "url": "https://ractai.com/dist/ract-latest.dmg",
@@ -15,5 +15,5 @@
       "filename": "ract-latest.dmg"
     }
   },
-  "releaseNotes": "release 新增DeepSeek 搜索支持；优化知识库问答 "
+  "releaseNotes": "release 决策模型参与搜索结果排序；决策模型参与上下文压缩；优化高性能渲染模式 "
 }
