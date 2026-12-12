@@ -15,7 +15,9 @@
 
         html {
             scroll-behavior: smooth;
-            background: rgb(250, 247, 242);
+            background: rgb(251, 251, 251);
+            background-image: radial-gradient(#dae3f3 1.5px, transparent 1.5px); 
+            background-size: 32px 32px; 
         }
 
         body {
@@ -95,7 +97,7 @@
         }
 
         .hero-content h1 {
-            font-size: 42px;
+            font-size: 64px;
             font-weight: 800;
             color: #1a1a1a;
             margin-bottom: 20px;
@@ -111,9 +113,9 @@
         }
 
         .hero-content p {
-            font-size: 15px;
+            font-size: 18px;
             color: #6b7280;
-            margin-bottom: 30px;
+            margin-bottom: 48px;
             line-height: 1.8;
             text-align: center;
         }
@@ -168,18 +170,18 @@
             font-size: 1rem;
             font-weight: 600;
             text-decoration: none;
-            border-radius: 8px;
+            border-radius: 30px;
             transition: all 0.3s ease;
             border: 2px solid transparent;
         }
 
         .btn-primary {
-            background: #2098f2;
+            background: #303031;
             color: #ffffff;
         }
 
         .btn-primary:hover {
-            background: #147ffa;
+            background: rgb(106, 116, 127);
             transform: translateY(-2px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
         }
@@ -207,6 +209,35 @@
             height: 100%;
             width: 100%;
             object-fit: contain;
+        }
+        .top-info {
+            position: relative;
+            margin: 10px auto;
+            height: 30px;
+            border-radius: 15px;
+            display: flex;
+            padding: 0 20px;
+            padding-left: 30px;
+            width: fit-content;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #666;
+            background: #fff;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+            
+        }
+
+        .top-info::before {
+            content: ' ';
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background: #2d9df3;
+            border-radius: 50%;
         }
 
         .animated-graphic {
@@ -270,7 +301,7 @@
 
         /* Features Section */
         .features {
-            padding: 80px 40px;
+            padding: 80px 0px;
         }
 
         .section-title {
@@ -282,19 +313,18 @@
         }
 
         .feature-item {
-            max-width: 1200px;
             margin: 0 auto 80px;
             display: block;
-            
             align-items: center;
             padding: 80px 20px;
-            border-radius: 20px;
         }
 
         .feature-item:nth-child(2n +1) {
-            background: #9e887a url('./hstatic/itembg.jpg') center/cover no-repeat;
-            color: #fff;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+            border-top: 1px solid #eee;
+            background-color: #fff;
+            box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+            color: #1a1a1a;
+            text-shadow: none;
         }
 
         .feature-item:nth-child(odd) .feature-content {
@@ -386,7 +416,7 @@
             }
 
             .hero-content p {
-                font-size: 16px;
+                font-size: 18px;
             }
             .features {
                 padding: 12px;
@@ -458,18 +488,19 @@
     <!-- Hero Section -->
     <section class="hero" id="ract">
         <div class="hero-content">
+            <div class="top-info">Swift 原生构建 · 体积仅几 MB · 完全免费</div>
             <h1>
-                <span class="lang-en">A small but feature-rich AI agent</span>
-                <span class="lang-zh">仅几 MB，但功能丰富的 AI Agent</span>
+                <span class="lang-en">Light as nothing, strong as ten thousand armies.</span>
+                <span class="lang-zh">轻若无物，强如万军。</span>
             </h1>
             <p>
                 <span class="lang-en">Features include automated actions, intelligent memory, MCP, Skills, LLM-Wiki, Sub/MultiAgent, website links, and IM integration capabilities similar to OpenClaw</span>
-                <span class="lang-zh">自动化动作、记忆、MCP、Skills、LLM-Wiki、Sub/MultiAgent、连接网站、TTS、模型网关和类 Claw 的多 IM 集成</span>
+                <span class="lang-zh">轻量且功能丰富的本地 AI Agent，支持LLM-Wiki、Sub/MultiAgent、多智能体群聊模式、自动化动作、记忆、MCP、Skills、数据连接器、TTS、模型网关和类 Claw 的多 IM 集成</span>
             </p>
             <div class="hero-buttons">
                 <a href="https://ractai.com/dist/ract-latest.dmg" class="btn btn-primary" id="mainDownloadBtn" target="_blank">
                     <span class="lang-en">Free Download </span>
-                    <span class="lang-zh">完全免费使用，下载 Mac 版</span>
+                    <span class="lang-zh">完全免费使用，下载 macOS 版（.dmg）</span>
                 </a>
                 <a href="https://github.com/echosoar/ractai/issues" class="btn btn-secondary" target="_blank">
                     <span class="lang-en">Issue Feedback</span>
@@ -510,7 +541,7 @@
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Conversation Gateway</span>
-                    <span class="lang-zh">会话网关</span>
+                    <span class="lang-zh">多渠道会话网关</span>
                 </h3>
                 <p>
                     <span class="lang-en">The Session Gateway provides the ability to expose Ract's AI capabilities to other applications, similar to OpenClaw. It can integrate Ract into third-party applications such as Lark, allowing you to remotely control Ract on other devices to complete tasks via IM software.</span>
@@ -545,7 +576,7 @@
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Group Chat</span>
-                    <span class="lang-zh">群聊</span>
+                    <span class="lang-zh">多智能体群聊模式</span>
                 </h3>
                 <p>
                     <span class="lang-en">
@@ -557,7 +588,7 @@ You can pull multiple AI agents with different roles and identities into a group
                 </p>
             </div>
             <div class="feature-visual">
-                <img src="./doc-static/usage/group-chat.png" />
+                <img src="./hstatic/qunliao.png" />
             </div>
         </div>
 
@@ -588,7 +619,7 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Memory System</span>
-                    <span class="lang-zh">记忆系统</span>
+                    <span class="lang-zh">灵活插拔的记忆系统</span>
                 </h3>
                 <p>
                     <span class="lang-en">During conversations, Ract automatically selects and retrieves global memories and items from your memory bank, associating the most relevant memories with your questions so the AI becomes a personal assistant that understands you.</span>
@@ -605,7 +636,7 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Skills</span>
-                    <span class="lang-zh">技能</span>
+                    <span class="lang-zh">技能 Skills</span>
                 </h3>
                 <p>
                     <span class="lang-en">Support one-click installation of various Skills to extend Ract's functionality.</span>
@@ -623,7 +654,7 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">MCP Support</span>
-                    <span class="lang-zh">MCP 支持</span>
+                    <span class="lang-zh">多种 MCP 协议支持</span>
                 </h3>
                 <p>
                     <span class="lang-en">Supports MCP protocol, integrating various tools and services to enhance automation capabilities and productivity.</span>
@@ -641,7 +672,7 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Built-in Tools</span>
-                    <span class="lang-zh">内置工具集</span>
+                    <span class="lang-zh">丰富的内置工具集</span>
                 </h3>
                 <p>
                     <span class="lang-en">A rich toolkit including web search, webpage reading, system notifications, file read/write, and file retrieval — everything needed for productivity, built in.</span>
@@ -657,7 +688,7 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">TTS</span>
-                    <span class="lang-zh">TTS 语音合成</span>
+                    <span class="lang-zh">内置 TTS 语音合成</span>
                 </h3>
                 <p>
                     <span class="lang-en">Convert AI-generated text into speech for playback, supporting multiple voices and language options.<br /></span>
@@ -675,18 +706,18 @@ You can pull multiple AI agents with different roles and identities into a group
             <div class="feature-content">
                 <h3>
                     <span class="lang-en">Website Integration</span>
-                    <span class="lang-zh">网站连接</span>
+                    <span class="lang-zh">高质量数据连接器</span>
                 </h3>
                 <p>
-                    <span class="lang-en">Connect to multiple websites and stay logged in. Browse pages and summarize social media updates under your authenticated identity.<br />Your login information is stored locally to ensure privacy and security.</span>
+                    <span class="lang-en">Connect to multiple websites and stay logged in, link your email, local system, and high-quality datasets.<br />Complete tasks with higher quality while ensuring privacy and security.</span>
                     <span class="lang-zh">
-                        连接到多个网站并保持登录状态。以已登录的身份帮你浏览页页面、总结社交媒体动态。<br />
-                        在本地保存你的登录信息，确保隐私和安全。
+                        连接到多个网站并保持登录状态、连接您的邮箱、连接本地系统和多种高质量数据集。<br />
+                        在确保隐私和安全的前提下，更高质量地完成任务。
                     </span>
                 </p>
             </div>
             <div class="feature-visual">
-                <img src="./hstatic/conn.png" />
+                <img src="./hstatic/connect.png" />
             </div>
         </div>
 
@@ -702,7 +733,7 @@ You can pull multiple AI agents with different roles and identities into a group
                 </p>
             </div>
             <div class="feature-visual">
-                <img src="./hstatic/stats.png" />
+                <img src="./hstatic/stat.png" />
             </div>
         </div>
     </section>
