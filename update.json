@@ -1,6 +1,6 @@
 {
-  "version": "0.2.76",
-  "releaseDate": "2026-12-02T11:19:28Z",
+  "version": "0.2.77",
+  "releaseDate": "2026-12-12T06:25:27Z",
   "downloads": {
     "universal": {
       "url": "https://ractai.com/dist/ract-latest.dmg",
@@ -15,5 +15,5 @@
       "filename": "ract-latest.dmg"
     }
   },
-  "releaseNotes": "release 决策模型参与搜索结果排序；决策模型参与上下文压缩；优化高性能渲染模式 "
+  "releaseNotes": "release 新增邮箱、本地浏览器、公众号和新闻数据连接器；优化高性能渲染模式的工具调用；优化系统提示词和界面 UI 交互 "
 }
