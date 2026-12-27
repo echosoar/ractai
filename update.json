@@ -1,6 +1,6 @@
 {
-  "version": "0.2.77",
-  "releaseDate": "2026-12-12T06:25:27Z",
+  "version": "0.2.78",
+  "releaseDate": "2026-12-27T07:49:16Z",
   "downloads": {
     "universal": {
       "url": "https://ractai.com/dist/ract-latest.dmg",
@@ -15,5 +15,5 @@
       "filename": "ract-latest.dmg"
     }
   },
-  "releaseNotes": "release 新增邮箱、本地浏览器、公众号和新闻数据连接器；优化高性能渲染模式的工具调用；优化系统提示词和界面 UI 交互 "
+  "releaseNotes": "release 新增 Ract 内部数据连接器；新增智能体独立记忆；优化记忆匹配、合并冲突处理及知识库检索性能；优化群聊与子智能体的记忆读取和工具折叠；修复切换会话后继续语音朗读的问题；修复 Computer Use 工具相关问题 "
 }
